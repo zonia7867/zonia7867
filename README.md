@@ -1,5 +1,5 @@
 # 💫 About Me:
-<br>🔭 Currently working on ML pipelines, Data Engineering, and full-stack web apps<br><br>👯 Looking to collaborate on AI/ML projects, data science tools, and open-source Python libraries<br><br>🤝 Looking for help with deep learning architectures and advanced NLP techniques<br><br>🌱 Currently learning TensorFlow, advanced ML model optimisation, and Generative AI<br><br>💬 Ask me about machine learning, data structures, competitive programming, or technical writing<br><br>⚡ Fun fact: I ranked Top 50 at ICPC Asia and I am Dean's List holder
+<br>🔭 Currently working on ML pipelines,AI Automation, Data Engineering, and full-stack web apps<br><br>👯 Looking to collaborate on AI/ML projects, data science tools, and open-source Python libraries<br><br>🤝 Looking for help with deep learning architectures and advanced NLP techniques<br><br>🌱 Currently learning TensorFlow, advanced ML model optimisation, and Generative AI<br><br>💬 Ask me about machine learning, data structures, competitive programming, or technical writing<br><br>⚡ Fun fact: I ranked Top 50 at ICPC Asia and I am Dean's List holder
 
 
 ## 🌐 Socials:
